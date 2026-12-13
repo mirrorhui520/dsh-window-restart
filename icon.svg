@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Desktop tools">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#2477f2" opacity="0.12"/>
+  <rect x="4.75" y="4.75" width="54.5" height="54.5" rx="13.25" fill="none" stroke="#2477f2" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- a caption bar with one extra entry on the right -->
+  <rect x="12" y="14" width="40" height="9" rx="3" fill="#2477f2" opacity="0.35"/>
+  <rect x="12" y="14" width="10" height="9" rx="3" fill="#2477f2" opacity="0.75"/>
+  <rect x="24" y="14" width="8" height="9" rx="3" fill="#2477f2" opacity="0.75"/>
+  <rect x="39" y="14" width="11" height="9" rx="3" fill="#2477f2"/>
+  <!-- window body with a restart arrow -->
+  <rect x="12" y="28" width="40" height="22" rx="4" fill="none" stroke="#2477f2" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M32 34.5a5.5 5.5 0 1 1-5.2 3.7" fill="none" stroke="#2477f2" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M26.2 34.4l3.4-1.9 1.6 3.6z" fill="#2477f2"/>
+</svg>

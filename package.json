@@ -1,0 +1,57 @@
+{
+  "name": "dsh-window-restart",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Real quit-and-relaunch restart from the desktop title bar, plus remembered window size and position across restarts.",
+  "license": "MIT",
+  "author": "mirrorhui520",
+  "homepage": "https://github.com/mirrorhui520/dsh-window-restart#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mirrorhui520/dsh-window-restart.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mirrorhui520/dsh-window-restart/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "desktop",
+    "windows",
+    "restart",
+    "window"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "bin/window-keeper.ps1",
+    "bin/restart.ps1",
+    "bin/restart-launcher.vbs",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": [
+        "win32"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

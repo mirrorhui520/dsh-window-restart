@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Window Restart",
+    "description": "Adds a \"More\" menu to the desktop caption bar with a real quit-and-relaunch restart, and remembers the window size and position across restarts."
+  }
+}
