@@ -81,9 +81,15 @@ pnpm add link:<插件目录绝对路径>
 
 然后在 profile 的 `package.json` 里把包名加入 `dsh.profile.bundles`，重启 DSH。
 
-### 方式二：插件管理器
+### 方式二：插件管理器（推荐）
 
-在 DSH 的插件管理器里添加本地目录或 Git 仓库源。插件详情页会显示本 README。
+在 DSH 的插件管理器里添加安装源，二选一：
+
+```
+https://github.com/mirrorhui520/dsh-window-restart
+```
+
+或本地目录（`link:` 形式），开发时用它更顺手。插件详情页会显示本 README。
 
 两种方式都需要**完全退出并重新打开 DSH 桌面端**才生效——插件列表和标题栏按钮是 Host 启动时装配的，改完 profile 后刷新页面不够。
 
